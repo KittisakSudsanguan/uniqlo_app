@@ -1,0 +1,177 @@
+class Product {
+  final String name;
+  final String category;
+  final String imgUrl;
+  final int originalPrice;
+  final int? salePrice;
+  final String? promotion;
+
+  Product({
+    required this.name,
+    required this.category,
+    required this.imgUrl,
+    required this.originalPrice,
+    this.salePrice,
+    this.promotion,
+  });
+
+  static List<Product> samples = [
+    Product(
+      name: 'Cotton Boxy Short Sleeve Shirt (White)',
+      category: 'WOMEN | XS-XXL',
+      imgUrl: 'assets/images/item1.webp',
+      originalPrice: 790,
+      salePrice: 590,
+      promotion: 'LIMITED OFFER',
+    ),
+    Product(
+      name: 'Open Collar Short Sleeve Shirt (Black)',
+      category: 'MEN | S-XXL',
+      imgUrl: 'assets/images/item2.webp',
+      originalPrice: 990,
+      salePrice: 790,
+      promotion: 'LIMITED OFFER',
+    ),
+    Product(
+      name: 'Stand Collar Short Sleeve Pullover Shirt',
+      category: 'MEN | S-XXL',
+      imgUrl: 'assets/images/item3.webp',
+      originalPrice: 990,
+      salePrice: 790,
+      promotion: 'SALE',
+    ),
+    Product(
+      name: 'Utility Overshirt Jacket (Olive)',
+      category: 'UNISEX | S-XXL',
+      imgUrl: 'assets/images/item4.webp',
+      originalPrice: 1490,
+      salePrice: 990,
+      promotion: 'LIMITED OFFER',
+    ),
+    Product(
+      name: 'Cotton Relaxed Long Sleeve Shirt (White)',
+      category: 'UNISEX | XS-XXL',
+      imgUrl: 'assets/images/item5.webp',
+      originalPrice: 990,
+      salePrice: 790,
+      promotion: 'WINTER SALE',
+    ),
+    Product(
+      name: 'Super Non-Iron Slim Fit Shirt (White Stripe)',
+      category: 'MEN | S-3XL',
+      imgUrl: 'assets/images/item6.webp',
+      originalPrice: 990,
+      promotion: 'NEW ARRIVAL',
+    ),
+    Product(
+      name: 'Rayon Long Sleeve Blouse (Dark Olive)',
+      category: 'WOMEN | XS-XXL',
+      imgUrl: 'assets/images/item7.webp',
+      originalPrice: 990,
+      salePrice: 790,
+      promotion: 'LIMITED OFFER',
+    ),
+    Product(
+      name: 'Easy Care Comfort Shirt (Light Stripe)',
+      category: 'MEN | S-XXL',
+      imgUrl: 'assets/images/item8.webp',
+      originalPrice: 990,
+      salePrice: 790,
+      promotion: 'BEST SELLER',
+    ),
+    Product(
+      name: 'Super Non-Iron Regular Fit Shirt (Light Blue)',
+      category: 'MEN | S-3XL',
+      imgUrl: 'assets/images/item9.webp',
+      originalPrice: 990,
+      salePrice: 790,
+      promotion: 'SALE',
+    ),
+    Product(
+      name: 'Super Non-Iron Striped Dress Shirt (Blue)',
+      category: 'MEN | S-XXL',
+      imgUrl: 'assets/images/item10.webp',
+      originalPrice: 990,
+      salePrice: 790,
+      promotion: 'LIMITED OFFER',
+    ),
+    Product(
+      name: 'Easy Care Fine Striped Shirt (Sky Blue)',
+      category: 'MEN | S-XXL',
+      imgUrl: 'assets/images/item11.webp',
+      originalPrice: 990,
+      promotion: 'NEW ARRIVAL',
+    ),
+    Product(
+      name: 'Washable Knit Skipper Polo Shirt (Navy)',
+      category: 'MEN | S-XXL',
+      imgUrl: 'assets/images/item12.webp',
+      originalPrice: 990,
+      salePrice: 790,
+      promotion: 'LIMITED OFFER',
+    ),
+    Product(
+      name: 'Oxford Boxy Short Sleeve Shirt (Blue)',
+      category: 'WOMEN | XS-XXL',
+      imgUrl: 'assets/images/item13.webp',
+      originalPrice: 790,
+      salePrice: 590,
+      promotion: 'SALE',
+    ),
+    Product(
+      name: 'Extra Fine Cotton Striped Shirt (Light Green)',
+      category: 'WOMEN | XS-XXL',
+      imgUrl: 'assets/images/item14.webp',
+      originalPrice: 990,
+      salePrice: 790,
+      promotion: 'LIMITED OFFER',
+    ),
+    Product(
+      name: 'Cotton Relaxed Striped Long Sleeve Shirt',
+      category: 'WOMEN | XS-XXL',
+      imgUrl: 'assets/images/item15.webp',
+      originalPrice: 990,
+      promotion: 'NEW ARRIVAL',
+    ),
+    Product(
+      name: 'Cotton Boxy Short Sleeve Shirt (Pink)',
+      category: 'WOMEN | XS-XXL',
+      imgUrl: 'assets/images/item16.webp',
+      originalPrice: 790,
+      salePrice: 490,
+      promotion: 'CLEARANCE',
+    ),
+    Product(
+      name: 'AIRism Cotton Oversized Crew Neck T-Shirt (White)',
+      category: 'UNISEX | XS-3XL',
+      imgUrl: 'assets/images/item17.webp',
+      originalPrice: 590,
+      salePrice: 390,
+      promotion: 'BEST SELLER',
+    ),
+    Product(
+      name: 'AIRism Cotton Oversized Crew Neck T-Shirt (Black)',
+      category: 'UNISEX | XS-3XL',
+      imgUrl: 'assets/images/item18.webp',
+      originalPrice: 590,
+      salePrice: 390,
+      promotion: 'SALE',
+    ),
+    Product(
+      name: 'Oxford Striped Cropped Shirt (Blue)',
+      category: 'WOMEN | XS-XXL',
+      imgUrl: 'assets/images/item19.webp',
+      originalPrice: 990,
+      salePrice: 790,
+      promotion: 'SPECIAL PRICE',
+    ),
+    Product(
+      name: 'Sweat Pullover Long Sleeve Hoodie (Black)',
+      category: 'UNISEX | XS-XXL',
+      imgUrl: 'assets/images/item20.webp',
+      originalPrice: 1290,
+      salePrice: 990,
+      promotion: 'LIMITED OFFER',
+    ),
+  ];
+}
